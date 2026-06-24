@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo de Vida Saudável</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333333;
+            line-height: 1.6;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 480px;
+            background-color: #ffffff;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2e7d32, #4caf50);
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 20px;
+            flex: 1;
+            padding-bottom: 100px;
+        }
+
+        .intro-text {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 25px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .section-card {
+            background-color: #f9fbf9;
+            border-left: 5px solid #4caf50;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+
+        .section-card.rotina { border-left-color: #2196f3; }
+        .section-card.alimentacao { border-left-color: #ff9800; }
+        .section-card.skincare { border-left-color: #e91e63; }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .rotina .section-title { color: #1e88e5; }
+        .alimentacao .section-title { color: #f57c00; }
+        .skincare .section-title { color: #d81b60; }
+
+        .subsection {
+            margin-bottom: 15px;
+        }
+
+        .subsection:last-child {
+            margin-bottom: 0;
+        }
+
+        .subsection-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #444;
+            margin-bottom: 4px;
+        }
+
+        .subsection-desc {
+            font-size: 14px;
+            color: #666;
+            text-align: justify;
+        }
+
+        .cta-container {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            max-width: 480px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 20px;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+            backdrop-filter: blur(5px);
+            z-index: 100;
+        }
+
+        .btn-cta {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #ff4e50, #f9d423);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(255, 78, 80, 0.4);
+            transition: transform 0.2s;
+            text-transform: uppercase;
+        }
+
+        .btn-cta:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <div class="header">
+            <h1>Viva Melhor</h1>
+            <p>Seu guia diário para uma vida equilibrada</p>
+        </div>
+
+        <div class="content">
+            <p class="intro-text">
+                "Construir um estilo de vida saudável não precisa ser sinônimo de restrição ou complicação. O segredo está na consistência de pequenos hábitos integrados ao seu dia. Vamos estruturar isso em três pilares práticos: rotina diária, alimentação inteligente e cuidados com a pele."
+            </p>
+
+            <!-- PILAR 1 -->
+            <div class="section-card rotina">
+                <div class="section-title">1. Rotina Diária Essencial</div>
+                <p class="subsection-desc" style="margin-bottom: 15px; font-style: italic;">
+                    Para se manter saudável a longo prazo, o seu dia deve respeitar o ritmo natural do corpo (o chamado ciclo circadiano). Em vez de tentar mudar tudo de uma vez, foque nesta estrutura básica:
+                </p>
+                
+                <div class="subsection">
+                    <div class="subsection-title">Manhã (Despertar e Ativação)</div>
+                    <div class="subsection-desc">Beba um copo de água logo ao acordar para reidratar o organismo. Se possível, exponha-se à luz solar natural por 10 a 15 minutos para sinalizar ao cérebro que o dia começou, regulando os hormônios do foco e da energia.</div>
+                </div>
+
+                <div class="subsection">
+                    <div class="subsection-title">Tarde (Movimento e Foco)</div>
+                    <div class="subsection-desc">Evite passar horas seguidas na mesma posição. Se você trabalha sentado, faça pequenas pausas a cada hora para caminhar ou se alongar por 2 minutos. Encaixe pelo menos 30 minutos de atividade física moderada no seu dia (pode ser musculação, corrida, caminhada ou dança).</div>
+                </div>
+
+                <div class="subsection">
+                    <div class="subsection-title">Noite (Higiene do Sono)</div>
+                    <div class="subsection-desc">Reduza as luzes da casa duas horas antes de dormir. Desligue telas (celular e TV) pelo menos 30 a 60 minutos antes de deitar. O sono de qualidade (7 a 8 horas) é o momento em que seu corpo se regenera — inclusive a sua pele.</div>
+                </div>
+            </div>
+
+            <!-- PILAR 2 -->
+            <div class="section-card alimentacao">
+                <div class="section-title">2. Alimentação Saudável sem Neurose</div>
+                <p class="subsection-desc" style="margin-bottom: 15px; font-style: italic;">
+                    Uma alimentação saudável não é sobre contar calorias obsessivamente, mas sobre a densidade nutricional (dar ao corpo o que ele precisa para funcionar bem).
+                </p>
+
+                <div class="subsection">
+                    <div class="subsection-title">A Regra do Prato Colorido</div>
+                    <div class="subsection-desc">Metade do seu prato principal deve ser composto por vegetais (legumes e verduras). O restante deve ser dividido entre proteínas de boa qualidade (frango, ovos, peixe, tofu) e carboidratos complexos (arroz integral, batata-doce, aveia), que liberam energia gradativamente no sangue.</div>
+                </div>
+
+                <div class="subsection">
+                    <div class="subsection-title">Desembale menos, descasque mais</div>
+                    <div class="subsection-desc">Baseie a sua dieta em alimentos naturais e reduza os ultraprocessados (comidas prontas congeladas, salgadinhos, refrigerantes). Eles contêm excesso de sódio, açúcar e conservantes que inflamam o corpo.</div>
+                </div>
+
+                <div class="subsection">
+                    <div class="subsection-title">Hidratação</div>
+                    <div class="subsection-desc">Calcule cerca de 35 ml de água para cada quilo do seu peso corporal. Se você pesa 70 kg, por exemplo, o ideal é consumir cerca de 2,4 litros de água ao longo do dia. A água limpa as toxinas do corpo e é o hidratante mais barato para a pele.</div>
+                </div>
+            </div>
+
+            <!-- PILAR 3 -->
+            <div class="section-card skincare">
+                <div class="section-title">3. Rotina de Skincare Eficiente</div>
+                <p class="subsection-desc" style="margin-bottom: 15px; font-style: italic;">
+                    Uma boa rotina de cuidados com a pele não precisa ter 10 passos. O minimalismo funciona melhor para evitar irritações. A regra de ouro é sempre aplicar os produtos do mais fluido (liquido) para o mais denso (cremoso). A estrutura perfeita para começar se divide entre o dia e a noite:
+                </p>
+
+                <div class="subsection">
+                    <div class="subsection-title">Rotina da Manhã (Foco em Proteção)</div>
+                    <div class="subsection-desc">
+                        • <strong>Limpeza:</strong> Lave o rosto com um sabonete facial adequado para o seu tipo de pele (oleosa, seca ou mista). Isso remove o sebo produzido durante a noite.<br>
+                        • <strong>Tratamento/Antioxidante (Opcional):</strong> Uma vitamina C líquida ajuda a proteger a pele contra os radicais livres (poluição e envelhecimento precoce).<br>
+                        • <strong>Hidratação:</strong> Essencial para todos os tipos de pele, inclusive as oleosas (pele oleosa não é pele hidratada; se faltar água, ela produz mais óleo para compensar).<br>
+                        • <strong>Proteção Solar (O Passo Mais Importante):</strong> Use protetor solar FPS 30 ou maior todos os dias, mesmo se for ficar em casa. Ele previne manchas, rugas precoces e doenças de pele.
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <div class="subsection-title">Rotina da Noite (Foco em Renovação)</div>
+                    <div class="subsection-desc">
+                        • <strong>Limpeza Dupla:</strong> Se usou maquiagem ou protetor solar com cor, use uma água micelar ou óleo de limpeza (cleansing oil) antes do sabonete facial para desobstruir os poros completamente.<br>
+                        • <strong>Tratamento Específico:</strong> É o momento de aplicar ácidos de renovação (como ácido glicólico ou salicílico) ou tratamentos para acne/manchas, caso use algum recomendado por dermatologista.<br>
+                        • <strong>Hidratação Noturna:</strong> Use um hidratante um pouco mais potente ou regenerador para ajudar a barreira da pele a se recuperar enquanto você dorme.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTÃO DE CONVERSÃO COM O LINK CORRETO -->
+        <div class="cta-container">
+            <a href="https://pay.kiwify.com.br/dRi6v6A" class="btn-cta" target="_blank">CLIQUE AQUI E MUDE DE VIDA AGORA</a>
+        </div>
+    </div>
+
+</body>
+</html>
